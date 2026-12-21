@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Threadscape logo">
+  <rect x="8" y="8" width="240" height="240" rx="62" fill="#08090B"/>
+  <path d="M78 157
+           C88 130 103 105 126 88
+           C143 75 164 69 180 78
+           C195 86 198 104 189 119
+           C181 133 165 144 148 155
+           L119 174
+           C139 168 157 161 175 153"
+        fill="none" stroke="#FFFFFF" stroke-width="13"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174 153 C180 153 186 158 186 165"
+        fill="none" stroke="#FFFFFF" stroke-width="10"
+        stroke-linecap="round"/>
+  <circle cx="193" cy="174" r="13" fill="#79B8F2"/>
+</svg>
