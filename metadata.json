@@ -1,0 +1,8 @@
+{
+  "name": "Pixora",
+  "description": "A visual discovery and inspiration platform featuring curated editorial photography, bespoke art plates, smart natural-language discovery, collections, and persistent wishlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
